@@ -1,0 +1,25 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+==========================================================================
+
+The Supernova-123M v3 model weights distributed via Releases of this repository
+(`supernova_v3_step74000_q8_0_with_heads.gguf`) are licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License
+(https://creativecommons.org/licenses/by-nc/4.0/legalcode).
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license,
+  and preserve all upstream notices in NOTICE.
+- NonCommercial — You may not use the material for commercial purposes.
+- Upstream Terms — Training data and pseudo-label annotations derive from
+  third-party datasets and tools listed in NOTICE (including HIT-SCIR LTP,
+  SkyPile-150B under Skywork Community License, Fineweb-Edu-Chinese-V2.1 under
+  Apache-2.0, FineWeb-Edu under ODC-By 1.0, and community/synthetic corpora).
+  Any use must also comply with the applicable upstream terms.
+
+NO WARRANTY: THE WEIGHTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
